@@ -8,6 +8,7 @@ class User extends Model {
   public password: any;
   public age: any;
   public status: any;
+  public city: any;
   public createdAt: any;
   public updatedAt: any;
 }
@@ -33,6 +34,10 @@ User.init(
     },
     age: {
       type: DataTypes.INTEGER,
+    },
+    city: {
+      type: DataTypes.STRING,
+      allowNull: false,
     },
     status: {
       type: DataTypes.STRING,
